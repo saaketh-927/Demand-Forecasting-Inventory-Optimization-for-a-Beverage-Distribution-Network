@@ -1,0 +1,4 @@
+model,MAPE_%,WAPE_%
+Seasonal naive,26.06,21.32
+Moving average (28d),26.94,21.51
+Holt-Winters,22.4,18.03

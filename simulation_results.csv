@@ -1,0 +1,3 @@
+policy,fill_rate_%,stockout_day_rate_%,avg_inventory_units
+Baseline (no safety stock),97.14,5.54,124417.19
+Optimized (ABC service levels + EOQ),99.58,1.07,259787.58
